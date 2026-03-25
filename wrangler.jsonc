@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "m365",
+  "name": "microsoftadmin",
   "main": "worker.js",
   "compatibility_date": "2026-03-18",
   "workers_dev": true,
